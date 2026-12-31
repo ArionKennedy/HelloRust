@@ -1,3 +1,5 @@
+use winit::event_loop:EventLoop;
+
 struct Person
 {
     pid: i32,
@@ -20,6 +22,8 @@ impl Person
 }
 
 fn main() {
+    let event_loop = EventLoop::new().unwrap();
+    
     let p1 = Person
     {
         pid: i32::from(1),
